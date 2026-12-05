@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "examplemod:block/immortal_peach_fruit" } }
+  ]
+}

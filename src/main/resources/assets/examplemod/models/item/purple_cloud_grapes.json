@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "examplemod:item/purple_cloud_grapes" }
+}

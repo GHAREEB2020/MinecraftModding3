@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "examplemod:block/jade_dew_pear_fruit" } }
+  ]
+}

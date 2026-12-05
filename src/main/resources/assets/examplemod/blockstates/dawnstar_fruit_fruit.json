@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "examplemod:block/dawnstar_fruit_fruit" } }
+  ]
+}

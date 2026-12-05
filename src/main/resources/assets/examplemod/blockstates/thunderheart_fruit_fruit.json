@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "examplemod:block/thunderheart_fruit_fruit" } }
+  ]
+}

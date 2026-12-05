@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "examplemod:block/dragonblood_pomegranate_fruit" } }
+  ]
+}

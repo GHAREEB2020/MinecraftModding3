@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "examplemod:block/golden_marrow_apricot_fruit" } }
+  ]
+}

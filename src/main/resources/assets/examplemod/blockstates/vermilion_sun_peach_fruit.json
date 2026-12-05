@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "examplemod:block/vermilion_sun_peach_fruit" } }
+  ]
+}

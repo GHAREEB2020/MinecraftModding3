@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "examplemod:block/azure_moon_plum_fruit" } }
+  ]
+}
